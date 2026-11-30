@@ -89,28 +89,6 @@
     "source": "https://www.taiwanobsessed.com/taiwan-in-december/"
   },
   {
-    "id": "yangmingshan-silvergrass-season",
-    "name": "Yangmingshan silvergrass season",
-    "type": "event",
-    "city": "Taipei",
-    "area": "Yangmingshan",
-    "price": 1,
-    "tags": [
-      "hiking",
-      "nature",
-      "outdoor",
-      "seasonal"
-    ],
-    "description": "Every autumn the slopes of Yangmingshan turn silver with blooming silvergrass. The Datun and Qingtiangang trails are the best for it, and best on a clear weekday.",
-    "url": "https://www.ymsnp.gov.tw/main_en/",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Qingtiangang+Grassland",
-    "status": "classic",
-    "start_date": "2026-10-15",
-    "end_date": "2026-11-30",
-    "added_at": "2026-10-18",
-    "source": "https://taiwantrailsandtales.com/tag/silvergrass-season-taiwan/"
-  },
-  {
     "id": "mizue",
     "name": "Mizue",
     "type": "restaurant",
