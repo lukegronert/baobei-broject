@@ -1298,27 +1298,6 @@
     "source": "https://news.tvbs.com.tw/entertainment/3243632"
   },
   {
-    "id": "domi-and-jd-beck-clapper-studio-2026",
-    "name": "DOMi & JD BECK: WHO ASKED? Tour",
-    "type": "event",
-    "city": "Taipei",
-    "area": "Zhongzheng",
-    "price": 3,
-    "tags": [
-      "concert",
-      "jazz",
-      "live music"
-    ],
-    "description": "Jazz duo DOMi & JD BECK bring their WHO ASKED? tour to Clapper Studio, on the 5th floor of Syntrend Creative Park, for one Friday night on Dec 4 (tickets NT$1,980 via Live Nation Taiwan). A good pick for a live-music date night in the city centre.",
-    "url": "https://www.livenation.com.tw/en/event/domi-and-jd-beck-who-asked-tour-taipei-tickets-edp1689630",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Clapper%20Studio%20Syntrend%20Creative%20Park%20Taipei",
-    "status": "new",
-    "start_date": "2026-12-04",
-    "end_date": "2026-12-04",
-    "added_at": "2026-11-22",
-    "source": "https://www.livenation.com.tw/en/event/domi-and-jd-beck-who-asked-tour-taipei-tickets-edp1689630"
-  },
-  {
     "id": "taipei-christmas-lights-daan-forest-park-2026",
     "name": "Taipei Christmas Lights at Daan Forest Park (臺北耶誕愛無限)",
     "type": "event",
@@ -1384,5 +1363,27 @@
     "end_date": "2027-04-06",
     "added_at": "2026-11-29",
     "source": "https://www.wowlavie.com/article/260027641"
+  },
+  {
+    "id": "paris-1874-impressionist-vr-songshan",
+    "name": "Paris 1874: The Impressionist Night VR (1874那一夜：印象派在巴黎)",
+    "type": "event",
+    "city": "Taipei",
+    "area": "Xinyi",
+    "price": 2,
+    "tags": [
+      "vr",
+      "art",
+      "immersive",
+      "exhibition"
+    ],
+    "description": "A 45-minute VR experience made with the Musée d'Orsay that takes you inside the first Impressionist exhibition in 1874 Paris, where you meet Monet, Renoir and Degas and see Impression, Sunrise come to life. It's at XR Playhouse in Songshan Cultural Park with a Chinese-dubbed version, and it's a fun shared art adventure for a date.",
+    "url": "https://www.cna.com.tw/postwrite/chi/451624",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=XR%20PLAYHOUSE%20%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80",
+    "status": "new",
+    "start_date": "2026-12-01",
+    "end_date": "2027-06-30",
+    "added_at": "2026-12-05",
+    "source": "https://www.cna.com.tw/postwrite/chi/451624"
   }
 ]
