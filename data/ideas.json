@@ -1385,5 +1385,28 @@
     "end_date": "2026-12-23",
     "added_at": "2026-12-07",
     "source": "https://www.opentix.life/event/2097504190905114625"
+  },
+  {
+    "id": "after-the-rain-aa-murakami-cmp-museum-taichung",
+    "name": "After the Rain: A.A. Murakami at CMP Museum (勤美術館《After the Rain》)",
+    "type": "event",
+    "city": "Taichung",
+    "area": "West District",
+    "price": 2,
+    "tags": [
+      "exhibition",
+      "art",
+      "immersive",
+      "day trip",
+      "indoor"
+    ],
+    "description": "A.A. Murakami's first Taiwan show, centred on New Spring, a six-metre white tree that drops mist-filled bubbles which burst into vapour when touched, inside Kengo Kuma's timber-lattice CMP Museum on Taichung's Calligraphy Greenway. Full-price tickets are NT$350.",
+    "url": "https://www.marieclaire.com.tw/lifestyle/art/97361",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8B%A4%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E5%8F%B0%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80%E9%A4%A8%E5%89%8D%E8%B7%AF79%E8%99%9F",
+    "status": "new",
+    "start_date": "2026-11-14",
+    "end_date": "2027-03-01",
+    "added_at": "2026-12-08",
+    "source": "https://www.bella.tw/articles/design&gadget/60753/taichung-cmp-inspiration-new-exhibition-after-the-rain"
   }
 ]
