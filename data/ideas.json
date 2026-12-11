@@ -1430,5 +1430,27 @@
     "end_date": "2027-01-17",
     "added_at": "2026-12-10",
     "source": "https://www.niusnews.com/=P03vanvb9"
+  },
+  {
+    "id": "qingquan-hot-spring-wufeng-reopening",
+    "name": "Qingquan Hot Spring House, Wufeng (清泉溫泉會館)",
+    "type": "place",
+    "city": "Hsinchu",
+    "area": "Wufeng",
+    "price": 1,
+    "tags": [
+      "hot spring",
+      "mountains",
+      "day trip",
+      "indigenous culture",
+      "outdoors"
+    ],
+    "description": "After years of renovation, this mountain hot spring house in Hsinchu's Qingquan tribal village reopens on Dec 19 for a three-month trial, with an outdoor pool, separate men's and women's indoor pools and six private rooms, open 8am to 5pm (bring your own towel). On Dec 19 to 20 there is also the 2026 Mountain and Light music festival at the village's chief's plaza, with Matzka, Suming and Amuyi performing, and the Qingquan and Taoshan trails are nearby.",
+    "url": "https://travel.ettoday.net/article/3286892.htm",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B8%85%E6%B3%89%E6%BA%AB%E6%B3%89%E6%9C%83%E9%A4%A8%20%E6%96%B0%E7%AB%B9%E7%B8%A3%E4%BA%94%E5%B3%B0%E9%84%89",
+    "status": "new",
+    "start_date": "2026-12-19",
+    "added_at": "2026-12-12",
+    "source": "https://travel.ettoday.net/article/3286892.htm"
   }
 ]
