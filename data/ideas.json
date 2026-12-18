@@ -1452,5 +1452,26 @@
     "start_date": "2026-12-11",
     "added_at": "2026-12-18",
     "source": "https://softopen.tw/features/bside-listening-bar/"
+  },
+  {
+    "id": "sushi-yamashiro-daan",
+    "name": "Sushi Yamashiro (鮨山城)",
+    "type": "restaurant",
+    "city": "Taipei",
+    "area": "Da'an",
+    "price": 4,
+    "tags": [
+      "sushi",
+      "omakase",
+      "japanese",
+      "counter seating",
+      "splurge"
+    ],
+    "description": "The first overseas branch of Ginza's Shiorian Yamashiro (栞庵やましろ), whose Ginza shop held a Michelin star for three years, opened in December on a lane off Xinyi Road Section 4. It's counter seating only, with kaiseki-style set menus of Edomae sushi, freshly fried tempura and seasonal seafood, from NT$3,000 at lunch up to NT$9,000, plus 10%. It's a special-occasion pick for sitting at the counter together.",
+    "url": "https://softopen.tw/features/sushi-yamashiro-daan/",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E9%AE%A8%E5%B1%B1%E5%9F%8E%20%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E4%BF%A1%E7%BE%A9%E8%B7%AF%E5%9B%9B%E6%AE%B5199%E5%B7%B733%E8%99%9F",
+    "status": "new",
+    "added_at": "2026-12-19",
+    "source": "https://softopen.tw/features/sushi-yamashiro-daan/"
   }
 ]
