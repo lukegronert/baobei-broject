@@ -1,27 +1,5 @@
 [
   {
-    "id": "new-taipei-christmasland",
-    "name": "New Taipei Christmasland",
-    "type": "event",
-    "city": "New Taipei",
-    "area": "Banqiao",
-    "price": 1,
-    "tags": [
-      "christmas",
-      "lights",
-      "night",
-      "free"
-    ],
-    "description": "Taiwan's biggest Christmas light show around Banqiao Station and the Civic Plaza, with a giant tree and a German Christmas market. 2026 dates are expected but not yet officially confirmed.",
-    "url": "https://www.taiwanobsessed.com/taiwan-in-december/",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=New+Taipei+City+Hall+Civic+Plaza+Banqiao",
-    "status": "classic",
-    "start_date": "2026-11-13",
-    "end_date": "2026-12-27",
-    "added_at": "2026-10-18",
-    "source": "https://www.taiwanobsessed.com/taiwan-in-december/"
-  },
-  {
     "id": "xinyi-district-christmas-lights",
     "name": "Xinyi District Christmas lights",
     "type": "event",
