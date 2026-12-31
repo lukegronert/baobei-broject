@@ -971,28 +971,6 @@
     "source": "https://tw.news.yahoo.com/%E5%A4%A7%E5%B7%A8%E8%9B%8B%E6%97%81-7%E5%AE%B6%E6%96%B0%E9%A4%90%E5%BB%B3-%E4%BE%86%E4%BA%86-%E5%B8%9D%E7%8E%8B%E8%9F%B9-%E7%8F%BE%E9%96%8B%E7%94%9F%E8%A0%94%E5%90%83%E5%88%B0%E9%A3%BD-055200538.html"
   },
   {
-    "id": "after-the-museum-moca-taipei",
-    "name": "After the Museum at MoCA Taipei (美術館之後)",
-    "type": "event",
-    "city": "Taipei",
-    "area": "Datong",
-    "price": 1,
-    "tags": [
-      "art",
-      "contemporary",
-      "exhibition",
-      "indoor"
-    ],
-    "description": "MoCA Taipei's final show before it closes for a three-year restoration turns the museum inside out, putting the labor, staffing and display machinery normally hidden behind the white walls on view, with artists including SIDE CORE. Go before it's gone for a while.",
-    "url": "https://www.mocataipei.org.tw/",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E7%95%B6%E4%BB%A3%E8%97%9D%E8%A1%93%E9%A4%A8+MoCA+Taipei",
-    "status": "new",
-    "start_date": "2026-09-19",
-    "end_date": "2026-12-31",
-    "added_at": "2026-10-22",
-    "source": "https://www.marieclaire.com.tw/lifestyle/art/96217"
-  },
-  {
     "id": "monet-to-matisse-toledo-fubon-art-museum",
     "name": "Monet to Matisse: Toledo Museum of Art Collection II (現代藝術百年：莫內到馬諦斯)",
     "type": "event",
@@ -1341,29 +1319,6 @@
     "start_date": "2026-12-19",
     "added_at": "2026-12-12",
     "source": "https://travel.ettoday.net/article/3286892.htm"
-  },
-  {
-    "id": "new-taipei-1314-river-fireworks-2027",
-    "name": "New Taipei 1314 Cross-River Fireworks (閃耀新北1314跨河煙火)",
-    "type": "event",
-    "city": "New Taipei",
-    "area": "Tamsui",
-    "price": 1,
-    "tags": [
-      "fireworks",
-      "new year's eve",
-      "riverside",
-      "free",
-      "night"
-    ],
-    "description": "Taiwan's earliest New Year's Eve fireworks: a 13-minute-14-second show (\"1314\" sounds like \"a lifetime together\" in Chinese) spanning 2 km over the Tamsui River mouth at 8:27pm, the first year with the new Danjiang Bridge as a backdrop. Watch from Fisherman's Wharf or the Bali side; there are also concerts with Mavis Fan and Fan Yi-chen and a food-truck market from 4pm, and it ends early enough to catch a second fireworks show at midnight.",
-    "url": "https://www.marieclaire.com.tw/lifestyle/news/97679",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=%E6%B7%A1%E6%B0%B4%E9%87%91%E8%89%B2%E6%B5%B7%E5%B2%B8%20%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%A1%E6%B0%B4%E5%8D%80",
-    "status": "new",
-    "start_date": "2026-12-31",
-    "end_date": "2026-12-31",
-    "added_at": "2026-12-17",
-    "source": "https://www.marieclaire.com.tw/lifestyle/news/97679"
   },
   {
     "id": "yangming-spring-yuanshan-grand-hotel",
